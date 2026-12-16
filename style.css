@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: system-ui, -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.hud {
+  width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  font-size: 1rem;
+}
+
+#btn-restart {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#btn-restart:hover {
+  background-color: #4f46e5;
+}
+
+canvas {
+  background-color: #111827;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hint {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}

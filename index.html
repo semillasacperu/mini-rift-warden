@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Rift Warden</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="game-wrapper">
+    <!-- HUD superior -->
+    <header class="hud">
+      <div>Oleada: <strong id="hud-wave">1 / 3</strong></div>
+      <div>Oro: <strong id="hud-gold">80</strong></div>
+      <div>Grieta: <strong id="hud-rift">100</strong> HP</div>
+      <button id="btn-restart" type="button">Reiniciar</button>
+    </header>
+
+    <!-- Lienzo principal de dibujo -->
+    <canvas id="game-canvas" width="800" height="450"></canvas>
+
+    <p class="hint">
+      Haz clic en un círculo vacío para invocar un Guardián (40 oro) o en un Guardián Nv.1 para mejorarlo a Nv.2 (50 oro).
+    </p>
+  </main>
+
+  <!-- type="module" habilita import/export nativo en el navegador -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
